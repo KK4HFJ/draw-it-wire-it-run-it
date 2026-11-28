@@ -1,0 +1,67 @@
+{
+ "name": "CbModbus",
+ "caption": "Modbus",
+ "width": 320,
+ "height": 150,
+ "code": "cb_modbus.py",
+ "objects": {
+  "lblVolts": {
+   "type": "Label",
+   "Caption": "-- V",
+   "Left": 15,
+   "Top": 15,
+   "Width": 140,
+   "Height": 34,
+   "FontSize": 18,
+   "FontBold": true
+  },
+  "lblAmps": {
+   "type": "Label",
+   "Caption": "-- A",
+   "Left": 165,
+   "Top": 15,
+   "Width": 140,
+   "Height": 34,
+   "FontSize": 18,
+   "FontBold": true
+  },
+  "cmdRelay": {
+   "type": "CommandButton",
+   "Caption": "Relay on",
+   "Left": 15,
+   "Top": 62,
+   "Width": 130,
+   "Height": 30
+  },
+  "lblRelay": {
+   "type": "Label",
+   "Caption": "Relay ?",
+   "Left": 160,
+   "Top": 67,
+   "Width": 150,
+   "Height": 22
+  },
+  "lblLink": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 15,
+   "Top": 112,
+   "Width": 290,
+   "Height": 22,
+   "ForeColor": "gray40"
+  },
+  "mb1": {
+   "type": "Modbus",
+   "Mode": "TCP",
+   "Host": "${METER_HOST:-127.0.0.1}",
+   "Port": 5020,
+   "UnitID": 1,
+   "PollInterval": 1000,
+   "Poll": [
+    "volts = hr 0 *0.1",
+    "amps = hr 1 /100",
+    "relay = co 0"
+   ]
+  }
+ }
+}

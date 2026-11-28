@@ -1,0 +1,12 @@
+{
+  "name": "RainSettings", "caption": "Settings", "width": 300, "height": 170, "code": "RainSettings.py",
+  "objects": {
+    "lblGauge": {"type": "Label", "Caption": "Gauge name", "Left": 20, "Top": 22, "Width": 90, "Height": 22},
+    "txtGauge": {"type": "TextBox", "Text": "", "Left": 115, "Top": 20, "Width": 165, "Height": 26},
+    "fraUnits": {"type": "Frame", "Caption": "Units", "Left": 20, "Top": 55, "Width": 260, "Height": 55},
+    "optIn":    {"type": "OptionButton", "Caption": "inches", "Left": 35, "Top": 75, "Width": 100, "Height": 24},
+    "optMm":    {"type": "OptionButton", "Caption": "millimetres", "Left": 145, "Top": 75, "Width": 120, "Height": 24},
+    "cmdOK":    {"type": "CommandButton", "Caption": "OK", "Left": 100, "Top": 122, "Width": 85, "Height": 32},
+    "cmdCancel":{"type": "CommandButton", "Caption": "Cancel", "Left": 195, "Top": 122, "Width": 85, "Height": 32}
+  }
+}

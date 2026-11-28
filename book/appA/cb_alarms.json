@@ -1,0 +1,62 @@
+{
+ "name": "CbAlarms",
+ "caption": "Alarms and AlarmPanel",
+ "width": 480,
+ "height": 260,
+ "code": "cb_alarms.py",
+ "objects": {
+  "lblTemp": {
+   "type": "Label",
+   "Caption": "Freezer",
+   "Left": 15,
+   "Top": 15,
+   "Width": 70,
+   "Height": 22
+  },
+  "sldTemp": {
+   "type": "Slider",
+   "Min": -10,
+   "Max": 40,
+   "Value": 0,
+   "ShowValue": true,
+   "Left": 85,
+   "Top": 0,
+   "Width": 380,
+   "Height": 50
+  },
+  "lblSummary": {
+   "type": "Label",
+   "Caption": "No alarms",
+   "Left": 15,
+   "Top": 58,
+   "Width": 340,
+   "Height": 22,
+   "FontBold": true
+  },
+  "cmdAck": {
+   "type": "CommandButton",
+   "Caption": "Ack all",
+   "Left": 365,
+   "Top": 54,
+   "Width": 100,
+   "Height": 30
+  },
+  "almPanel": {
+   "type": "AlarmPanel",
+   "Source": "alm1",
+   "Title": "Alarms",
+   "Left": 15,
+   "Top": 90,
+   "Width": 450,
+   "Height": 155
+  },
+  "alm1": {
+   "type": "Alarms",
+   "Interval": 500,
+   "Rules": [
+    "Warm: sldTemp.Value > 10 delay=3 deadband=2 priority=2 message=The freezer is warming",
+    "Thawing: sldTemp.Value > 32 priority=1 message=The freezer is thawing"
+   ]
+  }
+ }
+}

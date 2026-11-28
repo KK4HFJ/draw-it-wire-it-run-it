@@ -1,0 +1,59 @@
+{
+ "name": "CbMqtt",
+ "caption": "MQTT",
+ "width": 340,
+ "height": 220,
+ "code": "cb_mqtt.py",
+ "objects": {
+  "shpLink": {
+   "type": "Shape",
+   "Shape": "Oval",
+   "FillColor": "gray",
+   "Width": 18,
+   "Height": 18,
+   "Left": 15,
+   "Top": 15
+  },
+  "lblLink": {
+   "type": "Label",
+   "Caption": "Connecting...",
+   "Left": 40,
+   "Top": 13,
+   "Width": 280,
+   "Height": 22
+  },
+  "txtNote": {
+   "type": "TextBox",
+   "Text": "Hello from the cookbook",
+   "Left": 15,
+   "Top": 45,
+   "Width": 200,
+   "Height": 26
+  },
+  "cmdSend": {
+   "type": "CommandButton",
+   "Caption": "Publish",
+   "Left": 225,
+   "Top": 43,
+   "Width": 100,
+   "Height": 30
+  },
+  "lstIn": {
+   "type": "ListBox",
+   "Left": 15,
+   "Top": 82,
+   "Width": 310,
+   "Height": 125
+  },
+  "mq": {
+   "type": "MQTT",
+   "Broker": "${PW_MQTT_HOST:-localhost}",
+   "Port": "${PW_MQTT_PORT:-1883}",
+   "Username": "${PW_MQTT_USER:-}",
+   "Password": "${PW_MQTT_PASS:-}",
+   "Subscriptions": [
+    "cookbook/#"
+   ]
+  }
+ }
+}

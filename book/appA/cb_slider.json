@@ -1,0 +1,30 @@
+{
+ "name": "CbSlider",
+ "caption": "Slider",
+ "width": 300,
+ "height": 100,
+ "code": "cb_slider.py",
+ "objects": {
+  "sldSet": {
+   "type": "Slider",
+   "Min": 50,
+   "Max": 90,
+   "Value": 68,
+   "SmallChange": 1,
+   "LargeChange": 5,
+   "Left": 15,
+   "Top": 10,
+   "Width": 270,
+   "Height": 45
+  },
+  "lblSet": {
+   "type": "Label",
+   "Caption": "Heat to 68 °F",
+   "Left": 15,
+   "Top": 62,
+   "Width": 270,
+   "Height": 22,
+   "FontSize": 12
+  }
+ }
+}

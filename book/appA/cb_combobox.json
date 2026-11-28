@@ -1,0 +1,24 @@
+{
+ "name": "CbCombobox",
+ "caption": "ComboBox",
+ "width": 280,
+ "height": 100,
+ "code": "cb_combobox.py",
+ "objects": {
+  "cboBand": {
+   "type": "ComboBox",
+   "Left": 15,
+   "Top": 15,
+   "Width": 110,
+   "Height": 26
+  },
+  "lblFreq": {
+   "type": "Label",
+   "Caption": "Pick a band",
+   "Left": 140,
+   "Top": 18,
+   "Width": 130,
+   "Height": 22
+  }
+ }
+}

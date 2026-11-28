@@ -1,0 +1,20 @@
+{
+  "name": "RainLog", "caption": "Rain Gauge Log", "width": 440, "height": 360, "code": "RainLog.py",
+  "menu": [{"name": "mnuFile", "caption": "&File", "items": [
+      {"name": "mnuFileSettings", "caption": "&Settings...", "shortcut": "Ctrl+T"},
+      {"name": "mnuFileExport", "caption": "&Export CSV..."},
+      {"caption": "-"},
+      {"name": "mnuFileExit", "caption": "E&xit", "phone": false}]}],
+  "objects": {
+    "lblDate":   {"type": "Label", "Caption": "Date", "Left": 20, "Top": 22, "Width": 50, "Height": 22},
+    "txtDate":   {"type": "TextBox", "Text": "", "Left": 70, "Top": 20, "Width": 110, "Height": 26},
+    "lblAmount": {"type": "Label", "Caption": "Rain (in)", "Left": 195, "Top": 22, "Width": 75, "Height": 22},
+    "txtAmount": {"type": "TextBox", "Text": "", "Left": 275, "Top": 20, "Width": 60, "Height": 26},
+    "cmdAdd":    {"type": "CommandButton", "Caption": "Add", "Left": 345, "Top": 17, "Width": 75, "Height": 32},
+    "lblMonth":  {"type": "Label", "Caption": "", "FontSize": 13, "FontBold": true, "Left": 20, "Top": 62, "Width": 400, "Height": 28},
+    "lblYear":   {"type": "Label", "Caption": "", "Left": 20, "Top": 92, "Width": 400, "Height": 22},
+    "grdRain":   {"type": "Grid", "DataSource": "datRain", "Left": 20, "Top": 125, "Width": 400, "Height": 215},
+    "datRain":   {"type": "Data", "Table": "rain",
+                  "RecordSource": "SELECT date, amount FROM rain ORDER BY date DESC LIMIT 100"}
+  }
+}

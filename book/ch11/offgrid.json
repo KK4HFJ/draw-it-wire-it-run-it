@@ -1,0 +1,422 @@
+{
+  "name": "OffGrid",
+  "caption": "Off-grid power",
+  "width": 780,
+  "height": 696,
+  "code": "offgrid.py",
+  "objects": {
+    "lblTitle": {
+      "type": "Label",
+      "Caption": "Off-grid power",
+      "Left": 15,
+      "Top": 10,
+      "Width": 260,
+      "Height": 28,
+      "FontSize": 15,
+      "FontBold": true
+    },
+    "shpLink": {
+      "type": "Shape",
+      "FillColor": "gray",
+      "Left": 330,
+      "Top": 16,
+      "Width": 16,
+      "Height": 16
+    },
+    "lblLink": {
+      "type": "Label",
+      "Caption": "Connecting...",
+      "Left": 352,
+      "Top": 13,
+      "Width": 200,
+      "Height": 22
+    },
+    "shpInflux": {
+      "type": "Shape",
+      "FillColor": "gray",
+      "Left": 560,
+      "Top": 16,
+      "Width": 16,
+      "Height": 16
+    },
+    "lblInflux": {
+      "type": "Label",
+      "Caption": "InfluxDB --",
+      "Left": 582,
+      "Top": 13,
+      "Width": 190,
+      "Height": 22
+    },
+    "tabMain": {
+      "type": "TabStrip",
+      "Tabs": [
+        "Now",
+        "History",
+        "Generator"
+      ],
+      "Left": 10,
+      "Top": 44,
+      "Width": 760,
+      "Height": 640
+    },
+    "gauSOC": {
+      "type": "Gauge",
+      "Title": "Battery",
+      "Units": "%",
+      "Min": 0,
+      "Max": 100,
+      "Decimals": 0,
+      "Zones": [
+        "0 15 red",
+        "15 30 gold"
+      ],
+      "Left": 25,
+      "Top": 84,
+      "Width": 235,
+      "Height": 200
+    },
+    "gauPV": {
+      "type": "Gauge",
+      "Title": "Solar",
+      "Units": "W",
+      "Min": 0,
+      "Max": 3500,
+      "Decimals": 0,
+      "Left": 272,
+      "Top": 84,
+      "Width": 235,
+      "Height": 200
+    },
+    "gauBatt": {
+      "type": "Gauge",
+      "Title": "Battery power (+ charging)",
+      "Units": "W",
+      "Min": -3000,
+      "Max": 3000,
+      "Decimals": 0,
+      "Zones": [
+        "-3000 -2000 gold"
+      ],
+      "Left": 519,
+      "Top": 84,
+      "Width": 235,
+      "Height": 200
+    },
+    "lblVolts": {
+      "type": "Label",
+      "Caption": "Battery --",
+      "Left": 25,
+      "Top": 296,
+      "Width": 360,
+      "Height": 22,
+      "FontBold": true
+    },
+    "lblLoads": {
+      "type": "Label",
+      "Caption": "Loads --",
+      "Left": 395,
+      "Top": 296,
+      "Width": 360,
+      "Height": 22
+    },
+    "lblTTG": {
+      "type": "Label",
+      "Caption": "Time to go --",
+      "Left": 25,
+      "Top": 322,
+      "Width": 360,
+      "Height": 22
+    },
+    "lblGen": {
+      "type": "Label",
+      "Caption": "Generator --",
+      "Left": 395,
+      "Top": 322,
+      "Width": 360,
+      "Height": 22
+    },
+    "chtPower": {
+      "type": "Chart",
+      "Title": "Power",
+      "Units": "W",
+      "Window": 180,
+      "AutoScale": false,
+      "Decimals": 0,
+      "YMin": -3000,
+      "YMax": 3500,
+      "Series": [
+        "Solar",
+        "Loads",
+        "Battery"
+      ],
+      "Colors": [
+        "#f9a825",
+        "#1f77b4",
+        "#2ca02c"
+      ],
+      "Left": 25,
+      "Top": 354,
+      "Width": 730,
+      "Height": 170
+    },
+    "pnlAlarms": {
+      "type": "AlarmPanel",
+      "Title": "Alarms",
+      "Left": 25,
+      "Top": 532,
+      "Width": 730,
+      "Height": 140
+    },
+    "lblHistTitle": {
+      "type": "Label",
+      "Caption": "From InfluxDB",
+      "Left": 30,
+      "Top": 90,
+      "Width": 400,
+      "Height": 26,
+      "FontSize": 12,
+      "FontBold": true,
+      "TabPage": 1
+    },
+    "lblSolar": {
+      "type": "Label",
+      "Caption": "Solar, last 24 hours: --",
+      "Left": 30,
+      "Top": 130,
+      "Width": 500,
+      "Height": 24,
+      "TabPage": 1
+    },
+    "lblLoad": {
+      "type": "Label",
+      "Caption": "Loads, last 24 hours: --",
+      "Left": 30,
+      "Top": 160,
+      "Width": 500,
+      "Height": 24,
+      "TabPage": 1
+    },
+    "lblLow": {
+      "type": "Label",
+      "Caption": "Lowest charge, last 24 hours: --",
+      "Left": 30,
+      "Top": 190,
+      "Width": 500,
+      "Height": 24,
+      "TabPage": 1
+    },
+    "lblGenHours": {
+      "type": "Label",
+      "Caption": "Generator, last 7 days: --",
+      "Left": 30,
+      "Top": 220,
+      "Width": 500,
+      "Height": 24,
+      "TabPage": 1
+    },
+    "cmdRefresh": {
+      "type": "CommandButton",
+      "Caption": "Refresh",
+      "Left": 30,
+      "Top": 265,
+      "Width": 140,
+      "Height": 34,
+      "TabPage": 1
+    },
+    "lblAsOf": {
+      "type": "Label",
+      "Caption": "",
+      "Left": 185,
+      "Top": 272,
+      "Width": 500,
+      "Height": 22,
+      "TabPage": 1
+    },
+    "lblLogged": {
+      "type": "Label",
+      "Caption": "Logged: --",
+      "Left": 30,
+      "Top": 320,
+      "Width": 700,
+      "Height": 22,
+      "TabPage": 1
+    },
+    "fraMode": {
+      "type": "Frame",
+      "Caption": "Generator",
+      "Left": 30,
+      "Top": 90,
+      "Width": 220,
+      "Height": 130,
+      "TabPage": 2
+    },
+    "optAuto": {
+      "type": "OptionButton",
+      "Caption": "Automatic",
+      "Left": 45,
+      "Top": 115,
+      "Width": 190,
+      "Height": 24,
+      "TabPage": 2
+    },
+    "optOff": {
+      "type": "OptionButton",
+      "Caption": "Off",
+      "Left": 45,
+      "Top": 145,
+      "Width": 190,
+      "Height": 24,
+      "TabPage": 2
+    },
+    "optOn": {
+      "type": "OptionButton",
+      "Caption": "On (manual)",
+      "Left": 45,
+      "Top": 175,
+      "Width": 190,
+      "Height": 24,
+      "TabPage": 2
+    },
+    "lblStartAt": {
+      "type": "Label",
+      "Caption": "Start below (%)",
+      "Left": 280,
+      "Top": 100,
+      "Width": 180,
+      "Height": 24,
+      "TabPage": 2
+    },
+    "txtStartAt": {
+      "type": "TextBox",
+      "Text": "30",
+      "Left": 465,
+      "Top": 100,
+      "Width": 60,
+      "Height": 24,
+      "TabPage": 2
+    },
+    "lblStopAt": {
+      "type": "Label",
+      "Caption": "Stop at (%)",
+      "Left": 280,
+      "Top": 132,
+      "Width": 180,
+      "Height": 24,
+      "TabPage": 2
+    },
+    "txtStopAt": {
+      "type": "TextBox",
+      "Text": "85",
+      "Left": 465,
+      "Top": 132,
+      "Width": 60,
+      "Height": 24,
+      "TabPage": 2
+    },
+    "lblWait": {
+      "type": "Label",
+      "Caption": "Wait before starting (s)",
+      "Left": 280,
+      "Top": 164,
+      "Width": 180,
+      "Height": 24,
+      "TabPage": 2
+    },
+    "txtWait": {
+      "type": "TextBox",
+      "Text": "30",
+      "Left": 465,
+      "Top": 164,
+      "Width": 60,
+      "Height": 24,
+      "TabPage": 2
+    },
+    "lblGenState": {
+      "type": "Label",
+      "Caption": "Generator --",
+      "Left": 30,
+      "Top": 240,
+      "Width": 700,
+      "Height": 28,
+      "FontSize": 12,
+      "FontBold": true,
+      "TabPage": 2
+    },
+    "lblGenCheckT": {
+      "type": "Label",
+      "Caption": "Check:",
+      "Left": 30,
+      "Top": 274,
+      "Width": 60,
+      "Height": 22,
+      "TabPage": 2
+    },
+    "lblGenCheck": {
+      "type": "Label",
+      "Caption": "OK",
+      "Left": 90,
+      "Top": 274,
+      "Width": 120,
+      "Height": 22,
+      "TabPage": 2
+    },
+    "lstGen": {
+      "type": "ListBox",
+      "Left": 30,
+      "Top": 305,
+      "Width": 725,
+      "Height": 365,
+      "TabPage": 2
+    },
+    "gx": {
+      "type": "Modbus",
+      "Mode": "TCP",
+      "Host": "${GX_HOST:-127.0.0.1}",
+      "Port": "${GX_PORT:-5021}",
+      "UnitID": 100,
+      "PollInterval": 1000,
+      "Poll": [
+        "volts = hr 840 *0.1",
+        "amps = hr 841 i16 *0.1",
+        "batt_w = hr 842 i16",
+        "soc = hr 843",
+        "state = hr 844",
+        "ttg_h = hr 846 *100 /3600",
+        "pv_w = hr 850",
+        "ac_w = hr 817",
+        "dc_w = hr 860 i16",
+        "gen_w = hr 823 i16",
+        "relay1 = hr 806"
+      ],
+      "Fill": [
+        "soc -> gauSOC.Value",
+        "pv_w -> gauPV.Value",
+        "batt_w -> gauBatt.Value",
+        "pv_w -> chtPower.Value",
+        "ac_w -> chtPower.Value2",
+        "batt_w -> chtPower.Value3"
+      ]
+    },
+    "alm": {
+      "type": "Alarms",
+      "Interval": 1000,
+      "Rules": [
+        "NoGX: gx.Connected == False delay=5 priority=1 message=GX device not answering",
+        "BattCritical: gx.soc < 15 deadband=3 priority=1 message=Battery critical",
+        "BattLow: gx.soc < 30 deadband=3 priority=2 message=Battery low",
+        "LowVolts: gx.volts < 47 delay=5 priority=1 message=Battery voltage low",
+        "HeavyLoad: gx.ac_w > 2500 delay=5 priority=2 message=Heavy AC load",
+        "GenFault: lblGenCheck.Caption == FAULT delay=60 priority=1 message=Generator called for but not producing power",
+        "GenRunning: gx.gen_w > 0 priority=3 message=Generator running"
+      ]
+    },
+    "flx": {
+      "type": "InfluxDB",
+      "Tags": [
+        "site = ${PW_SITE:-homestead}"
+      ],
+      "LogEvery": 0,
+      "FlushEvery": 10
+    }
+  }
+}

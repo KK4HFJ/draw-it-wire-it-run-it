@@ -1,0 +1,66 @@
+{
+ "name": "CbSnmp",
+ "caption": "SNMP",
+ "width": 320,
+ "height": 150,
+ "code": "cb_snmp.py",
+ "objects": {
+  "lblModel": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 15,
+   "Top": 12,
+   "Width": 290,
+   "Height": 22
+  },
+  "lblCharge": {
+   "type": "Label",
+   "Caption": "-- %",
+   "Left": 15,
+   "Top": 40,
+   "Width": 140,
+   "Height": 34,
+   "FontSize": 18,
+   "FontBold": true
+  },
+  "lblRuntime": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 165,
+   "Top": 48,
+   "Width": 140,
+   "Height": 22
+  },
+  "lblSource": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 15,
+   "Top": 82,
+   "Width": 290,
+   "Height": 22
+  },
+  "lblLink": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 15,
+   "Top": 112,
+   "Width": 290,
+   "Height": 22,
+   "ForeColor": "gray40"
+  },
+  "ups": {
+   "type": "SNMP",
+   "Host": "${UPS1_HOST:-127.0.0.1}",
+   "Port": "${UPS1_PORT:-1611}",
+   "Version": "2c",
+   "Community": "${UPS_COMMUNITY:-public}",
+   "PollInterval": 2000,
+   "Poll": [
+    "model = upsIdentModel",
+    "charge = upsEstimatedChargeRemaining",
+    "runtime = upsEstimatedMinutesRemaining",
+    "source = upsOutputSource"
+   ]
+  }
+ }
+}

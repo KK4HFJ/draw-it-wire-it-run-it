@@ -1,0 +1,19 @@
+{
+  "name": "MeterDirect",
+  "caption": "One meter, straight from the PC",
+  "width": 330,
+  "height": 170,
+  "code": "meter_direct.py",
+  "objects": {
+    "lblTitle": {"type": "Label", "Caption": "Transformer T1", "FontBold": true, "Left": 15, "Top": 10, "Width": 300, "Height": 22},
+    "segTemp":  {"type": "SegmentDisplay", "Style": "LED", "Digits": 4, "Decimals": 1, "Value": "----",
+                 "Left": 15, "Top": 38, "Width": 220, "Height": 76},
+    "lblUnits": {"type": "Label", "Caption": "°C", "FontSize": 16, "Left": 245, "Top": 60, "Width": 60, "Height": 30},
+    "lblStatus":{"type": "Label", "Caption": "Opening the port...", "ForeColor": "gray40",
+                 "Left": 15, "Top": 125, "Width": 300, "Height": 36},
+    "mb1": {"type": "Modbus", "Mode": "RTU", "SerialPort": "${METER_PORT:-auto}", "Settings": "9600,e,8,1",
+            "UnitID": 1, "PollInterval": 1000, "Timeout": 1,
+            "Poll": ["temp = hr 2 i16 *0.1"],
+            "Fill": ["temp -> segTemp.Value"]}
+  }
+}

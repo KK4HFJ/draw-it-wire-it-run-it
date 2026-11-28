@@ -1,0 +1,12 @@
+secrets.h
+.env
+*.env
+panelworks-setx.cmd
+mosquitto/passwd
+*.key
+certs/
+*.db
+*-tickets.csv
+__pycache__/
+dist/
+build/

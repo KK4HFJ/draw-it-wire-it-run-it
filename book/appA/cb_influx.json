@@ -1,0 +1,58 @@
+{
+ "name": "CbInflux",
+ "caption": "InfluxDB",
+ "width": 330,
+ "height": 150,
+ "code": "cb_influx.py",
+ "objects": {
+  "sldTemp": {
+   "type": "Slider",
+   "Min": 30,
+   "Max": 100,
+   "Value": 68,
+   "Left": 15,
+   "Top": 10,
+   "Width": 300,
+   "Height": 45
+  },
+  "shpLink": {
+   "type": "Shape",
+   "Shape": "Oval",
+   "FillColor": "gray",
+   "Width": 18,
+   "Height": 18,
+   "Left": 15,
+   "Top": 70
+  },
+  "lblLink": {
+   "type": "Label",
+   "Caption": "Waiting for InfluxDB",
+   "Left": 40,
+   "Top": 68,
+   "Width": 275,
+   "Height": 22
+  },
+  "lblWritten": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 15,
+   "Top": 100,
+   "Width": 300,
+   "Height": 22,
+   "ForeColor": "gray40"
+  },
+  "influx": {
+   "type": "InfluxDB",
+   "URL": "${INFLUX_URL:-http://localhost:8086}",
+   "Org": "${INFLUX_ORG:-home}",
+   "Bucket": "${INFLUX_BUCKET:-panelworks}",
+   "Token": "${INFLUX_TOKEN:-}",
+   "Measurement": "cookbook",
+   "LogFields": [
+    "temp = sldTemp.Value"
+   ],
+   "LogEvery": 5,
+   "FlushEvery": 5
+  }
+ }
+}
