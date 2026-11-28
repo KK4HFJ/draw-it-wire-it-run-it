@@ -1,0 +1,29 @@
+{
+ "name": "CbGrid",
+ "caption": "Grid",
+ "width": 340,
+ "height": 210,
+ "code": "cb_grid.py",
+ "objects": {
+  "grdTickets": {
+   "type": "Grid",
+   "Columns": [
+    "Ticket",
+    "Truck",
+    "Net lb"
+   ],
+   "Left": 10,
+   "Top": 10,
+   "Width": 320,
+   "Height": 150
+  },
+  "lblPicked": {
+   "type": "Label",
+   "Caption": "Click a row",
+   "Left": 10,
+   "Top": 170,
+   "Width": 320,
+   "Height": 22
+  }
+ }
+}

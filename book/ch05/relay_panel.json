@@ -1,0 +1,124 @@
+{
+  "name": "RelayPanel",
+  "caption": "Relay Board",
+  "width": 480,
+  "height": 330,
+  "code": "relay_panel.py",
+  "objects": {
+    "fraRelays": {
+      "type": "Frame",
+      "Caption": "Relays",
+      "Left": 10,
+      "Top": 10,
+      "Width": 260,
+      "Height": 190
+    },
+    "chkRelay(1)": {
+      "type": "CheckBox",
+      "Caption": "1  Motor forward",
+      "Left": 25,
+      "Top": 35,
+      "Width": 170,
+      "Height": 26
+    },
+    "chkRelay(2)": {
+      "type": "CheckBox",
+      "Caption": "2  Motor reverse",
+      "Left": 25,
+      "Top": 75,
+      "Width": 170,
+      "Height": 26
+    },
+    "chkRelay(3)": {
+      "type": "CheckBox",
+      "Caption": "3  Fan",
+      "Left": 25,
+      "Top": 115,
+      "Width": 170,
+      "Height": 26
+    },
+    "chkRelay(4)": {
+      "type": "CheckBox",
+      "Caption": "4  Light",
+      "Left": 25,
+      "Top": 155,
+      "Width": 170,
+      "Height": 26
+    },
+    "shpRelay(1)": {
+      "type": "Shape",
+      "FillColor": "gray",
+      "Left": 215,
+      "Top": 36,
+      "Width": 24,
+      "Height": 24
+    },
+    "shpRelay(2)": {
+      "type": "Shape",
+      "FillColor": "gray",
+      "Left": 215,
+      "Top": 76,
+      "Width": 24,
+      "Height": 24
+    },
+    "shpRelay(3)": {
+      "type": "Shape",
+      "FillColor": "gray",
+      "Left": 215,
+      "Top": 116,
+      "Width": 24,
+      "Height": 24
+    },
+    "shpRelay(4)": {
+      "type": "Shape",
+      "FillColor": "gray",
+      "Left": 215,
+      "Top": 156,
+      "Width": 24,
+      "Height": 24
+    },
+    "cmdAllOff": {
+      "type": "CommandButton",
+      "Caption": "ALL OFF",
+      "FontBold": true,
+      "Left": 285,
+      "Top": 20,
+      "Width": 180,
+      "Height": 44
+    },
+    "shpLink": {
+      "type": "Shape",
+      "FillColor": "red",
+      "Left": 285,
+      "Top": 82,
+      "Width": 18,
+      "Height": 18
+    },
+    "lblLink": {
+      "type": "Label",
+      "Caption": "Looking for the board...",
+      "Left": 310,
+      "Top": 79,
+      "Width": 165,
+      "Height": 24,
+      "AutoSize": true
+    },
+    "lstLog": {
+      "type": "ListBox",
+      "Left": 10,
+      "Top": 210,
+      "Width": 460,
+      "Height": 108
+    },
+    "ser1": {
+      "type": "Serial",
+      "Port": "socket://127.0.0.1:7000",
+      "Settings": "115200,n,8,1"
+    },
+    "tmrPing": {
+      "type": "Timer",
+      "Interval": 2000,
+      "Enabled": true
+    }
+  }
+}

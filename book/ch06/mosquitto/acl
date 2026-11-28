@@ -1,0 +1,14 @@
+# Mosquitto ACL for the chapter 6 cistern.  acl_file /etc/mosquitto/acl
+# the ESP32 node: its own topics only
+user cistern
+topic readwrite home/cistern/#
+
+# the control panel: read everything, command the pump, and its own topics
+user panelworks
+topic read home/#
+topic write home/cistern/pump/cmd
+topic readwrite panelworks/#
+
+# a watch-only account, for a second screen: can't switch anything
+user viewer
+topic read home/#

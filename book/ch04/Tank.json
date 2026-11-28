@@ -1,0 +1,82 @@
+{
+  "name": "Tank",
+  "caption": "Cistern Level",
+  "width": 480,
+  "height": 340,
+  "code": "Tank.py",
+  "objects": {
+    "picTank": {
+      "type": "PictureBox",
+      "BackColor": "white",
+      "Left": 20,
+      "Top": 20,
+      "Width": 120,
+      "Height": 220
+    },
+    "sldLevel": {
+      "type": "Slider",
+      "Min": 100,
+      "Max": 0,
+      "Value": 62,
+      "Orientation": "Vertical",
+      "TickFrequency": 25,
+      "Left": 145,
+      "Top": 20,
+      "Width": 95,
+      "Height": 220
+    },
+    "lblLevel": {
+      "type": "Label",
+      "Caption": "",
+      "FontSize": 20,
+      "FontBold": true,
+      "Left": 250,
+      "Top": 20,
+      "Width": 215,
+      "Height": 40
+    },
+    "lblGal": {
+      "type": "Label",
+      "Caption": "",
+      "Left": 250,
+      "Top": 62,
+      "Width": 215,
+      "Height": 22
+    },
+    "pbLevel": {
+      "type": "ProgressBar",
+      "Max": 100,
+      "Left": 250,
+      "Top": 95,
+      "Width": 215,
+      "Height": 22
+    },
+    "chtLevel": {
+      "type": "Chart",
+      "Title": "Level",
+      "Units": "%",
+      "Window": 60,
+      "AutoScale": false,
+      "YMin": 0,
+      "YMax": 100,
+      "Left": 250,
+      "Top": 130,
+      "Width": 215,
+      "Height": 110
+    },
+    "lblHint": {
+      "type": "Label",
+      "Caption": "Drag the slider, or click in the tank.",
+      "ForeColor": "gray40",
+      "Left": 20,
+      "Top": 255,
+      "Width": 440,
+      "Height": 22
+    },
+    "tmrPlot": {
+      "type": "Timer",
+      "Interval": 1000,
+      "Enabled": true
+    }
+  }
+}

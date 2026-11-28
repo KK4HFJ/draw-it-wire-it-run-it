@@ -1,0 +1,52 @@
+{
+ "name": "CbData",
+ "caption": "Data",
+ "width": 360,
+ "height": 250,
+ "code": "cb_data.py",
+ "objects": {
+  "sldLevel": {
+   "type": "Slider",
+   "Min": 0,
+   "Max": 100,
+   "Value": 60,
+   "Left": 15,
+   "Top": 10,
+   "Width": 220,
+   "Height": 45
+  },
+  "cmdLog": {
+   "type": "CommandButton",
+   "Caption": "Log it",
+   "Left": 245,
+   "Top": 18,
+   "Width": 100,
+   "Height": 30
+  },
+  "grdLog": {
+   "type": "Grid",
+   "DataSource": "datLog",
+   "Left": 15,
+   "Top": 62,
+   "Width": 330,
+   "Height": 145
+  },
+  "lblCount": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 15,
+   "Top": 215,
+   "Width": 330,
+   "Height": 22,
+   "ForeColor": "gray40"
+  },
+  "datLog": {
+   "type": "Data",
+   "Table": "levels",
+   "LogFields": [
+    "level = sldLevel.Value"
+   ],
+   "RecordSource": "SELECT time, level FROM levels ORDER BY id DESC LIMIT 50"
+  }
+ }
+}

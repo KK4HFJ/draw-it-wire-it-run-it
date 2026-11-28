@@ -1,0 +1,54 @@
+{
+ "name": "CbNut",
+ "caption": "NUT",
+ "width": 300,
+ "height": 140,
+ "code": "cb_nut.py",
+ "objects": {
+  "shpMains": {
+   "type": "Shape",
+   "Shape": "Oval",
+   "FillColor": "gray",
+   "Width": 18,
+   "Height": 18,
+   "Left": 15,
+   "Top": 17
+  },
+  "lblStatus": {
+   "type": "Label",
+   "Caption": "Waiting for upsd",
+   "Left": 40,
+   "Top": 15,
+   "Width": 250,
+   "Height": 24,
+   "FontSize": 12
+  },
+  "lblCharge": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 15,
+   "Top": 50,
+   "Width": 270,
+   "Height": 22
+  },
+  "lblRuntime": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 15,
+   "Top": 75,
+   "Width": 270,
+   "Height": 22
+  },
+  "nut1": {
+   "type": "NUT",
+   "Host": "${NUT_HOST:-127.0.0.1}",
+   "Port": "${NUT_PORT:-13493}",
+   "UPS": "${NUT_UPS:-pi-ups}",
+   "PollInterval": 2000,
+   "Poll": [
+    "charge = battery.charge",
+    "runtime = battery.runtime /60"
+   ]
+  }
+ }
+}

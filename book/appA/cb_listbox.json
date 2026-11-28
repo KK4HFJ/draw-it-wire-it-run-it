@@ -1,0 +1,48 @@
+{
+ "name": "CbListbox",
+ "caption": "ListBox",
+ "width": 320,
+ "height": 200,
+ "code": "cb_listbox.py",
+ "objects": {
+  "lstJobs": {
+   "type": "ListBox",
+   "Left": 15,
+   "Top": 15,
+   "Width": 160,
+   "Height": 130
+  },
+  "txtJob": {
+   "type": "TextBox",
+   "Text": "",
+   "Left": 15,
+   "Top": 155,
+   "Width": 160,
+   "Height": 26
+  },
+  "cmdAdd": {
+   "type": "CommandButton",
+   "Caption": "Add",
+   "Left": 190,
+   "Top": 153,
+   "Width": 115,
+   "Height": 30
+  },
+  "cmdDone": {
+   "type": "CommandButton",
+   "Caption": "Done",
+   "Left": 190,
+   "Top": 15,
+   "Width": 115,
+   "Height": 30
+  },
+  "lblPicked": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 190,
+   "Top": 55,
+   "Width": 120,
+   "Height": 22
+  }
+ }
+}

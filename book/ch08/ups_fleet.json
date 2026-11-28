@@ -1,0 +1,412 @@
+{
+ "name": "UpsFleet",
+ "caption": "UPS fleet",
+ "width": 820,
+ "height": 510,
+ "code": "ups_fleet.py",
+ "objects": {
+  "lblHead0": {
+   "type": "Label",
+   "Caption": "UPS",
+   "FontBold": true,
+   "ForeColor": "gray30",
+   "Left": 15,
+   "Top": 12,
+   "Width": 150,
+   "Height": 22
+  },
+  "lblHead1": {
+   "type": "Label",
+   "Caption": "Power",
+   "FontBold": true,
+   "ForeColor": "gray30",
+   "Left": 175,
+   "Top": 12,
+   "Width": 150,
+   "Height": 22
+  },
+  "lblHead2": {
+   "type": "Label",
+   "Caption": "Runtime",
+   "FontBold": true,
+   "ForeColor": "gray30",
+   "Left": 345,
+   "Top": 12,
+   "Width": 150,
+   "Height": 22
+  },
+  "lblHead3": {
+   "type": "Label",
+   "Caption": "Load",
+   "FontBold": true,
+   "ForeColor": "gray30",
+   "Left": 505,
+   "Top": 12,
+   "Width": 150,
+   "Height": 22
+  },
+  "lblHead4": {
+   "type": "Label",
+   "Caption": "Battery",
+   "FontBold": true,
+   "ForeColor": "gray30",
+   "Left": 655,
+   "Top": 12,
+   "Width": 150,
+   "Height": 22
+  },
+  "lblName(0)": {
+   "type": "Label",
+   "Caption": "UPS 1",
+   "FontBold": true,
+   "FontSize": 11,
+   "Left": 15,
+   "Top": 44,
+   "Width": 150,
+   "Height": 24
+  },
+  "lblModel(0)": {
+   "type": "Label",
+   "Caption": "",
+   "ForeColor": "gray40",
+   "Left": 15,
+   "Top": 70,
+   "Width": 155,
+   "Height": 44
+  },
+  "shpSrc(0)": {
+   "type": "Shape",
+   "FillColor": "gray",
+   "Left": 175,
+   "Top": 48,
+   "Width": 18,
+   "Height": 18
+  },
+  "lblSrc(0)": {
+   "type": "Label",
+   "Caption": "Connecting...",
+   "Left": 200,
+   "Top": 46,
+   "Width": 140,
+   "Height": 48
+  },
+  "segRun(0)": {
+   "type": "SegmentDisplay",
+   "Style": "LCD Reverse",
+   "Digits": 3,
+   "Decimals": 0,
+   "Value": "---",
+   "Left": 345,
+   "Top": 44,
+   "Width": 110,
+   "Height": 56
+  },
+  "lblMin(0)": {
+   "type": "Label",
+   "Caption": "min",
+   "Left": 460,
+   "Top": 76,
+   "Width": 40,
+   "Height": 22
+  },
+  "pbLoad(0)": {
+   "type": "ProgressBar",
+   "Value": 0,
+   "Left": 505,
+   "Top": 50,
+   "Width": 140,
+   "Height": 20
+  },
+  "lblLoad(0)": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 505,
+   "Top": 74,
+   "Width": 140,
+   "Height": 22
+  },
+  "lblBatt(0)": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 655,
+   "Top": 46,
+   "Width": 150,
+   "Height": 60
+  },
+  "lblName(1)": {
+   "type": "Label",
+   "Caption": "UPS 2",
+   "FontBold": true,
+   "FontSize": 11,
+   "Left": 15,
+   "Top": 136,
+   "Width": 150,
+   "Height": 24
+  },
+  "lblModel(1)": {
+   "type": "Label",
+   "Caption": "",
+   "ForeColor": "gray40",
+   "Left": 15,
+   "Top": 162,
+   "Width": 155,
+   "Height": 44
+  },
+  "shpSrc(1)": {
+   "type": "Shape",
+   "FillColor": "gray",
+   "Left": 175,
+   "Top": 140,
+   "Width": 18,
+   "Height": 18
+  },
+  "lblSrc(1)": {
+   "type": "Label",
+   "Caption": "Connecting...",
+   "Left": 200,
+   "Top": 138,
+   "Width": 140,
+   "Height": 48
+  },
+  "segRun(1)": {
+   "type": "SegmentDisplay",
+   "Style": "LCD Reverse",
+   "Digits": 3,
+   "Decimals": 0,
+   "Value": "---",
+   "Left": 345,
+   "Top": 136,
+   "Width": 110,
+   "Height": 56
+  },
+  "lblMin(1)": {
+   "type": "Label",
+   "Caption": "min",
+   "Left": 460,
+   "Top": 168,
+   "Width": 40,
+   "Height": 22
+  },
+  "pbLoad(1)": {
+   "type": "ProgressBar",
+   "Value": 0,
+   "Left": 505,
+   "Top": 142,
+   "Width": 140,
+   "Height": 20
+  },
+  "lblLoad(1)": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 505,
+   "Top": 166,
+   "Width": 140,
+   "Height": 22
+  },
+  "lblBatt(1)": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 655,
+   "Top": 138,
+   "Width": 150,
+   "Height": 60
+  },
+  "lblName(2)": {
+   "type": "Label",
+   "Caption": "UPS 3",
+   "FontBold": true,
+   "FontSize": 11,
+   "Left": 15,
+   "Top": 228,
+   "Width": 150,
+   "Height": 24
+  },
+  "lblModel(2)": {
+   "type": "Label",
+   "Caption": "",
+   "ForeColor": "gray40",
+   "Left": 15,
+   "Top": 254,
+   "Width": 155,
+   "Height": 44
+  },
+  "shpSrc(2)": {
+   "type": "Shape",
+   "FillColor": "gray",
+   "Left": 175,
+   "Top": 232,
+   "Width": 18,
+   "Height": 18
+  },
+  "lblSrc(2)": {
+   "type": "Label",
+   "Caption": "Connecting...",
+   "Left": 200,
+   "Top": 230,
+   "Width": 140,
+   "Height": 48
+  },
+  "segRun(2)": {
+   "type": "SegmentDisplay",
+   "Style": "LCD Reverse",
+   "Digits": 3,
+   "Decimals": 0,
+   "Value": "---",
+   "Left": 345,
+   "Top": 228,
+   "Width": 110,
+   "Height": 56
+  },
+  "lblMin(2)": {
+   "type": "Label",
+   "Caption": "min",
+   "Left": 460,
+   "Top": 260,
+   "Width": 40,
+   "Height": 22
+  },
+  "pbLoad(2)": {
+   "type": "ProgressBar",
+   "Value": 0,
+   "Left": 505,
+   "Top": 234,
+   "Width": 140,
+   "Height": 20
+  },
+  "lblLoad(2)": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 505,
+   "Top": 258,
+   "Width": 140,
+   "Height": 22
+  },
+  "lblBatt(2)": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 655,
+   "Top": 230,
+   "Width": 150,
+   "Height": 60
+  },
+  "lblTraps": {
+   "type": "Label",
+   "Caption": "Traps",
+   "FontBold": true,
+   "ForeColor": "gray30",
+   "Left": 15,
+   "Top": 322,
+   "Width": 200,
+   "Height": 22
+  },
+  "lstTraps": {
+   "type": "ListBox",
+   "Left": 15,
+   "Top": 346,
+   "Width": 395,
+   "Height": 150
+  },
+  "pnlAlarms": {
+   "type": "AlarmPanel",
+   "Title": "Alarms",
+   "Left": 420,
+   "Top": 322,
+   "Width": 385,
+   "Height": 174
+  },
+  "snmp(0)": {
+   "type": "SNMP",
+   "Host": "${UPS1_HOST:-127.0.0.1}",
+   "Port": "${UPS1_PORT:-1611}",
+   "Version": "2c",
+   "Community": "${UPS_COMMUNITY:-public}",
+   "WriteCommunity": "${UPS_WRITE_COMMUNITY:-private}",
+   "PollInterval": 2000,
+   "Timeout": 2,
+   "Retries": 1,
+   "Poll": [
+    "model = upsIdentModel",
+    "name = sysName",
+    "where = sysLocation",
+    "status = upsBatteryStatus",
+    "onBatt = upsSecondsOnBattery",
+    "runtime = upsEstimatedMinutesRemaining",
+    "charge = upsEstimatedChargeRemaining",
+    "battV = upsBatteryVoltage /10",
+    "source = upsOutputSource",
+    "load = upsOutputPercentLoad.1",
+    "inV = upsInputVoltage.1"
+   ],
+   "TrapPort": 1162
+  },
+  "snmp(1)": {
+   "type": "SNMP",
+   "Host": "${UPS2_HOST:-127.0.0.1}",
+   "Port": "${UPS2_PORT:-1612}",
+   "Version": "2c",
+   "Community": "${UPS_COMMUNITY:-public}",
+   "WriteCommunity": "${UPS_WRITE_COMMUNITY:-private}",
+   "PollInterval": 2000,
+   "Timeout": 2,
+   "Retries": 1,
+   "Poll": [
+    "model = upsIdentModel",
+    "name = sysName",
+    "where = sysLocation",
+    "status = upsBatteryStatus",
+    "onBatt = upsSecondsOnBattery",
+    "runtime = upsEstimatedMinutesRemaining",
+    "charge = upsEstimatedChargeRemaining",
+    "battV = upsBatteryVoltage /10",
+    "source = upsOutputSource",
+    "load = upsOutputPercentLoad.1",
+    "inV = upsInputVoltage.1"
+   ]
+  },
+  "snmp(2)": {
+   "type": "SNMP",
+   "Host": "${UPS3_HOST:-127.0.0.1}",
+   "Port": "${UPS3_PORT:-1613}",
+   "Version": "2c",
+   "Community": "${UPS_COMMUNITY:-public}",
+   "WriteCommunity": "${UPS_WRITE_COMMUNITY:-private}",
+   "PollInterval": 2000,
+   "Timeout": 2,
+   "Retries": 1,
+   "Poll": [
+    "model = upsIdentModel",
+    "name = sysName",
+    "where = sysLocation",
+    "status = upsBatteryStatus",
+    "onBatt = upsSecondsOnBattery",
+    "runtime = upsEstimatedMinutesRemaining",
+    "charge = upsEstimatedChargeRemaining",
+    "battV = upsBatteryVoltage /10",
+    "source = upsOutputSource",
+    "load = upsOutputPercentLoad.1",
+    "inV = upsInputVoltage.1"
+   ]
+  },
+  "alm1": {
+   "type": "Alarms",
+   "Interval": 1000,
+   "Rules": [
+    "Lost1: snmp(0).Connected == False delay=10 priority=1 message=UPS 1 not answering",
+    "OnBatt1: snmp(0).source == 5 priority=2 message=UPS 1 on battery",
+    "LowRun1: snmp(0).runtime < 10 delay=5 priority=1 message=UPS 1 under 10 minutes left",
+    "Load1: snmp(0).load > 80 delay=30 deadband=5 priority=2 message=UPS 1 load over 80 %",
+    "Hot1: snmp(0).tempC > 40 delay=60 deadband=2 priority=2 message=UPS 1 battery hot",
+    "Lost2: snmp(1).Connected == False delay=10 priority=1 message=UPS 2 not answering",
+    "OnBatt2: snmp(1).source == 5 priority=2 message=UPS 2 on battery",
+    "LowRun2: snmp(1).runtime < 10 delay=5 priority=1 message=UPS 2 under 10 minutes left",
+    "Load2: snmp(1).load > 80 delay=30 deadband=5 priority=2 message=UPS 2 load over 80 %",
+    "Hot2: snmp(1).tempC > 40 delay=60 deadband=2 priority=2 message=UPS 2 battery hot",
+    "Lost3: snmp(2).Connected == False delay=10 priority=1 message=UPS 3 not answering",
+    "OnBatt3: snmp(2).source == 5 priority=2 message=UPS 3 on battery",
+    "LowRun3: snmp(2).runtime < 10 delay=5 priority=1 message=UPS 3 under 10 minutes left",
+    "Load3: snmp(2).load > 80 delay=30 deadband=5 priority=2 message=UPS 3 load over 80 %",
+    "Hot3: snmp(2).tempC > 40 delay=60 deadband=2 priority=2 message=UPS 3 battery hot"
+   ]
+  }
+ }
+}

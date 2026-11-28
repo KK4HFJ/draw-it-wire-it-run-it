@@ -1,0 +1,58 @@
+{
+ "name": "CbWatchdog",
+ "caption": "Watchdog",
+ "width": 320,
+ "height": 150,
+ "code": "cb_watchdog.py",
+ "mqtt": {
+  "broker": "${PW_MQTT_HOST:-localhost}",
+  "port": "${PW_MQTT_PORT:-1883}",
+  "username": "${PW_MQTT_USER:-}",
+  "password": "${PW_MQTT_PASS:-}"
+ },
+ "objects": {
+  "cmdBeat": {
+   "type": "CommandButton",
+   "Caption": "Kettle says hello",
+   "Left": 15,
+   "Top": 15,
+   "Width": 180,
+   "Height": 30,
+   "publish": {
+    "Click": {
+     "topic": "cookbook/kettle/beat",
+     "payload": "hello"
+    }
+   }
+  },
+  "lblState": {
+   "type": "Label",
+   "Caption": "Kettle: WAITING",
+   "Left": 15,
+   "Top": 58,
+   "Width": 290,
+   "Height": 26,
+   "FontSize": 12
+  },
+  "lblHint": {
+   "type": "Label",
+   "Caption": "Quiet 10 s: LATE. Quiet 15 s: LOST.",
+   "Left": 15,
+   "Top": 95,
+   "Width": 290,
+   "Height": 22,
+   "ForeColor": "gray40"
+  },
+  "wd1": {
+   "type": "Watchdog",
+   "Devices": [
+    "kettle = cookbook/kettle/# every 5"
+   ]
+  },
+  "tmrShow": {
+   "type": "Timer",
+   "Interval": 500,
+   "Enabled": true
+  }
+ }
+}

@@ -1,0 +1,323 @@
+{
+ "name": "Transformers",
+ "caption": "Transformer temperatures",
+ "width": 760,
+ "height": 595,
+ "code": "transformers.py",
+ "objects": {
+  "lblName(0)": {
+   "type": "Label",
+   "Caption": "T1",
+   "FontBold": true,
+   "FontSize": 12,
+   "Alignment": "Center",
+   "Left": 15,
+   "Top": 12,
+   "Width": 175,
+   "Height": 24
+  },
+  "segTemp(0)": {
+   "type": "SegmentDisplay",
+   "Style": "LCD",
+   "Digits": 4,
+   "Decimals": 1,
+   "Value": "----",
+   "Left": 15,
+   "Top": 40,
+   "Width": 175,
+   "Height": 66
+  },
+  "shpFan(0)": {
+   "type": "Shape",
+   "FillColor": "gray",
+   "Left": 25,
+   "Top": 118,
+   "Width": 18,
+   "Height": 18
+  },
+  "lblFan(0)": {
+   "type": "Label",
+   "Caption": "Fans off",
+   "Left": 49,
+   "Top": 116,
+   "Width": 135,
+   "Height": 22
+  },
+  "lblName(1)": {
+   "type": "Label",
+   "Caption": "T2",
+   "FontBold": true,
+   "FontSize": 12,
+   "Alignment": "Center",
+   "Left": 200,
+   "Top": 12,
+   "Width": 175,
+   "Height": 24
+  },
+  "segTemp(1)": {
+   "type": "SegmentDisplay",
+   "Style": "LCD",
+   "Digits": 4,
+   "Decimals": 1,
+   "Value": "----",
+   "Left": 200,
+   "Top": 40,
+   "Width": 175,
+   "Height": 66
+  },
+  "shpFan(1)": {
+   "type": "Shape",
+   "FillColor": "gray",
+   "Left": 210,
+   "Top": 118,
+   "Width": 18,
+   "Height": 18
+  },
+  "lblFan(1)": {
+   "type": "Label",
+   "Caption": "Fans off",
+   "Left": 234,
+   "Top": 116,
+   "Width": 135,
+   "Height": 22
+  },
+  "lblName(2)": {
+   "type": "Label",
+   "Caption": "T3",
+   "FontBold": true,
+   "FontSize": 12,
+   "Alignment": "Center",
+   "Left": 385,
+   "Top": 12,
+   "Width": 175,
+   "Height": 24
+  },
+  "segTemp(2)": {
+   "type": "SegmentDisplay",
+   "Style": "LCD",
+   "Digits": 4,
+   "Decimals": 1,
+   "Value": "----",
+   "Left": 385,
+   "Top": 40,
+   "Width": 175,
+   "Height": 66
+  },
+  "shpFan(2)": {
+   "type": "Shape",
+   "FillColor": "gray",
+   "Left": 395,
+   "Top": 118,
+   "Width": 18,
+   "Height": 18
+  },
+  "lblFan(2)": {
+   "type": "Label",
+   "Caption": "Fans off",
+   "Left": 419,
+   "Top": 116,
+   "Width": 135,
+   "Height": 22
+  },
+  "lblName(3)": {
+   "type": "Label",
+   "Caption": "T4",
+   "FontBold": true,
+   "FontSize": 12,
+   "Alignment": "Center",
+   "Left": 570,
+   "Top": 12,
+   "Width": 175,
+   "Height": 24
+  },
+  "segTemp(3)": {
+   "type": "SegmentDisplay",
+   "Style": "LCD",
+   "Digits": 4,
+   "Decimals": 1,
+   "Value": "----",
+   "Left": 570,
+   "Top": 40,
+   "Width": 175,
+   "Height": 66
+  },
+  "shpFan(3)": {
+   "type": "Shape",
+   "FillColor": "gray",
+   "Left": 580,
+   "Top": 118,
+   "Width": 18,
+   "Height": 18
+  },
+  "lblFan(3)": {
+   "type": "Label",
+   "Caption": "Fans off",
+   "Left": 604,
+   "Top": 116,
+   "Width": 135,
+   "Height": 22
+  },
+  "chtTemps": {
+   "type": "Chart",
+   "Title": "Top-oil temperature",
+   "Units": "°C",
+   "Window": 600,
+   "AutoScale": false,
+   "YMin": 20,
+   "YMax": 100,
+   "Decimals": 0,
+   "Series": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+   ],
+   "Left": 15,
+   "Top": 148,
+   "Width": 730,
+   "Height": 175
+  },
+  "fraFans": {
+   "type": "Frame",
+   "Caption": "Fans",
+   "Left": 15,
+   "Top": 333,
+   "Width": 360,
+   "Height": 95
+  },
+  "lblStart": {
+   "type": "Label",
+   "Caption": "Start fans at",
+   "Left": 30,
+   "Top": 360,
+   "Width": 100,
+   "Height": 22
+  },
+  "txtFanStart": {
+   "type": "TextBox",
+   "Text": "",
+   "Left": 132,
+   "Top": 358,
+   "Width": 64,
+   "Height": 26
+  },
+  "lblDegC": {
+   "type": "Label",
+   "Caption": "°C",
+   "Left": 200,
+   "Top": 360,
+   "Width": 28,
+   "Height": 22
+  },
+  "cmdSet": {
+   "type": "CommandButton",
+   "Caption": "Set",
+   "Left": 240,
+   "Top": 356,
+   "Width": 80,
+   "Height": 30
+  },
+  "chkOverride": {
+   "type": "CheckBox",
+   "Caption": "Run every fan now",
+   "Left": 30,
+   "Top": 394,
+   "Width": 300,
+   "Height": 24
+  },
+  "fraGateway": {
+   "type": "Frame",
+   "Caption": "Gateway",
+   "Left": 385,
+   "Top": 333,
+   "Width": 360,
+   "Height": 95
+  },
+  "shpGw": {
+   "type": "Shape",
+   "FillColor": "gray",
+   "Left": 400,
+   "Top": 362,
+   "Width": 18,
+   "Height": 18
+  },
+  "lblGw": {
+   "type": "Label",
+   "Caption": "Connecting...",
+   "Left": 426,
+   "Top": 360,
+   "Width": 310,
+   "Height": 22
+  },
+  "lblAgeText": {
+   "type": "Label",
+   "Caption": "Readings last changed",
+   "Left": 400,
+   "Top": 394,
+   "Width": 160,
+   "Height": 22
+  },
+  "lblAge": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 562,
+   "Top": 394,
+   "Width": 100,
+   "Height": 22
+  },
+  "pnlAlarms": {
+   "type": "AlarmPanel",
+   "Title": "Alarms",
+   "Left": 15,
+   "Top": 440,
+   "Width": 730,
+   "Height": 140
+  },
+  "mb1": {
+   "type": "Modbus",
+   "Mode": "TCP",
+   "Host": "${GW_HOST:-127.0.0.1}",
+   "Port": "${GW_PORT:-5022}",
+   "UnitID": 1,
+   "PollInterval": 1000,
+   "Timeout": 3,
+   "Poll": [
+    "t1 = hr 0 i16 *0.1",
+    "t2 = hr 1 i16 *0.1",
+    "t3 = hr 2 i16 *0.1",
+    "t4 = hr 3 i16 *0.1",
+    "s1 = hr 10",
+    "s2 = hr 11",
+    "s3 = hr 12",
+    "s4 = hr 13",
+    "fanStart = hr 20 i16 *0.1",
+    "beat = hr 30",
+    "fan1 = co 0",
+    "fan2 = co 1",
+    "fan3 = co 2",
+    "fan4 = co 3",
+    "override = co 10"
+   ]
+  },
+  "alm1": {
+   "type": "Alarms",
+   "Interval": 1000,
+   "Rules": [
+    "NoGateway: mb1.Connected == False delay=5 priority=1 message=Gateway not answering",
+    "Stale: lblAge.Caption > 15 priority=1 message=Gateway readings have stopped",
+    "TripT1: mb1.t1 > 95 delay=5 deadband=3 priority=1 message=T1 over temperature",
+    "TripT2: mb1.t2 > 95 delay=5 deadband=3 priority=1 message=T2 over temperature",
+    "TripT3: mb1.t3 > 95 delay=5 deadband=3 priority=1 message=T3 over temperature",
+    "TripT4: mb1.t4 > 95 delay=5 deadband=3 priority=1 message=T4 over temperature",
+    "HotT1: mb1.t1 > 85 delay=10 deadband=3 priority=2 message=T1 running hot",
+    "HotT2: mb1.t2 > 85 delay=10 deadband=3 priority=2 message=T2 running hot",
+    "HotT3: mb1.t3 > 85 delay=10 deadband=3 priority=2 message=T3 running hot",
+    "HotT4: mb1.t4 > 85 delay=10 deadband=3 priority=2 message=T4 running hot",
+    "MeterT1: mb1.s1 == 1 delay=2 priority=2 message=T1 meter silent: fans forced on",
+    "MeterT2: mb1.s2 == 1 delay=2 priority=2 message=T2 meter silent: fans forced on",
+    "MeterT3: mb1.s3 == 1 delay=2 priority=2 message=T3 meter silent: fans forced on",
+    "MeterT4: mb1.s4 == 1 delay=2 priority=2 message=T4 meter silent: fans forced on"
+   ]
+  }
+ }
+}

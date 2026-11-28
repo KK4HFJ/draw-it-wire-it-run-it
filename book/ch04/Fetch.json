@@ -1,0 +1,9 @@
+{
+  "name": "Fetch", "caption": "Weather", "width": 420, "height": 150, "code": "Fetch.py",
+  "objects": {
+    "txtUrl":    {"type": "TextBox", "Text": "https://wttr.in/?format=3", "Left": 20, "Top": 20, "Width": 280, "Height": 26},
+    "cmdFetch":  {"type": "CommandButton", "Caption": "Fetch", "Left": 310, "Top": 17, "Width": 90, "Height": 32},
+    "lblResult": {"type": "Label", "Caption": "", "FontSize": 13, "Left": 20, "Top": 65, "Width": 380, "Height": 30},
+    "lblStatus": {"type": "Label", "Caption": "", "ForeColor": "gray40", "Left": 20, "Top": 105, "Width": 380, "Height": 22}
+  }
+}

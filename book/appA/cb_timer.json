@@ -1,0 +1,41 @@
+{
+ "name": "CbTimer",
+ "caption": "Timer",
+ "width": 260,
+ "height": 120,
+ "code": "cb_timer.py",
+ "objects": {
+  "lblTime": {
+   "type": "Label",
+   "Caption": "0.0 s",
+   "Left": 15,
+   "Top": 10,
+   "Width": 230,
+   "Height": 40,
+   "FontSize": 22,
+   "FontBold": true,
+   "Alignment": "Center"
+  },
+  "cmdGo": {
+   "type": "CommandButton",
+   "Caption": "Start",
+   "Left": 15,
+   "Top": 65,
+   "Width": 110,
+   "Height": 30
+  },
+  "cmdReset": {
+   "type": "CommandButton",
+   "Caption": "Reset",
+   "Left": 135,
+   "Top": 65,
+   "Width": 110,
+   "Height": 30
+  },
+  "tmrWatch": {
+   "type": "Timer",
+   "Interval": 100,
+   "Enabled": false
+  }
+ }
+}

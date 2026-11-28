@@ -1,0 +1,11 @@
+{
+  "name": "ZoneBoard", "caption": "Zone Board", "width": 420, "height": 190, "code": "ZoneBoard.py",
+  "objects": {
+    "shpZone(0)": {"type": "Shape", "FillColor": "gray", "Left": 26, "Top": 30, "Width": 28, "Height": 28},
+    "lblZone(0)": {"type": "Label", "Caption": "Z1", "Alignment": "Center", "Left": 20, "Top": 64, "Width": 40, "Height": 20},
+    "cmdAllOn":   {"type": "CommandButton", "Caption": "All on", "Left": 20, "Top": 130, "Width": 90, "Height": 32},
+    "cmdAllOff":  {"type": "CommandButton", "Caption": "All off", "Left": 120, "Top": 130, "Width": 90, "Height": 32},
+    "cmdOdd":     {"type": "CommandButton", "Caption": "Odd zones", "Left": 220, "Top": 130, "Width": 110, "Height": 32},
+    "lblCount":   {"type": "Label", "Caption": "", "Left": 340, "Top": 136, "Width": 75, "Height": 22}
+  }
+}

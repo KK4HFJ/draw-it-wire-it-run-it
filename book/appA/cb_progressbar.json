@@ -1,0 +1,34 @@
+{
+ "name": "CbProgressbar",
+ "caption": "ProgressBar",
+ "width": 280,
+ "height": 100,
+ "code": "cb_progressbar.py",
+ "objects": {
+  "pbTank": {
+   "type": "ProgressBar",
+   "Max": 100,
+   "Value": 0,
+   "Left": 15,
+   "Top": 15,
+   "Width": 250,
+   "Height": 22
+  },
+  "cmdFill": {
+   "type": "CommandButton",
+   "Caption": "Fill 10 %",
+   "Left": 15,
+   "Top": 50,
+   "Width": 120,
+   "Height": 30
+  },
+  "lblTank": {
+   "type": "Label",
+   "Caption": "0 %",
+   "Left": 150,
+   "Top": 55,
+   "Width": 100,
+   "Height": 22
+  }
+ }
+}

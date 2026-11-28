@@ -1,0 +1,45 @@
+{
+ "name": "CbWebrequest",
+ "caption": "WebRequest",
+ "width": 300,
+ "height": 140,
+ "code": "cb_webrequest.py",
+ "objects": {
+  "lblTemp": {
+   "type": "Label",
+   "Caption": "--",
+   "Left": 15,
+   "Top": 12,
+   "Width": 270,
+   "Height": 40,
+   "FontSize": 22,
+   "FontBold": true
+  },
+  "lblWind": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 15,
+   "Top": 58,
+   "Width": 270,
+   "Height": 22
+  },
+  "lblWhen": {
+   "type": "Label",
+   "Caption": "",
+   "Left": 15,
+   "Top": 84,
+   "Width": 270,
+   "Height": 22,
+   "ForeColor": "gray40"
+  },
+  "wx": {
+   "type": "WebRequest",
+   "PollInterval": 600000,
+   "URL": "${WEATHER_URL:-https://api.open-meteo.com/v1/forecast}?latitude=36.16&longitude=-86.78&current=temperature_2m,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph",
+   "Poll": [
+    "temp = current.temperature_2m",
+    "wind = current.wind_speed_10m"
+   ]
+  }
+ }
+}
